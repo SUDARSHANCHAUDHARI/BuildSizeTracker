@@ -13,6 +13,13 @@
 
 Records APK/AAB size per app over time and shows the trend, so size regressions are visible across releases. Stdlib only. History: ~/Documents/BuildSizes/history.json
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="BuildSizeTracker screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
