@@ -13,6 +13,15 @@
 
 Records APK/AAB size per app over time and shows the trend, so size regressions are visible across releases. Stdlib only. History: ~/Documents/BuildSizes/history.json
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/BuildSizeTracker.git
+cd BuildSizeTracker
+```
+
 ## Usage
 
 ```bash
@@ -24,6 +33,10 @@ python3 build_size_tracker.py --about
 ## Requirements
 
 - Python 3 (standard library only — no dependencies)
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
