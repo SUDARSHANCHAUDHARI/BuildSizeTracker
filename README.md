@@ -11,7 +11,7 @@
 
 > ⚠️ **v1.0 — written but not yet verified on-device.** Test on your machine before relying on it.
 
-Records APK/AAB size per app over time and shows the trend, so size regressions are visible across releases. Stdlib only. History: ~/Documents/BuildSizes/history.json
+Records APK/AAB size per app over time and shows the trend, so size regressions are visible across releases. History is kept under `~/Documents/BuildSizes/`. Stdlib only.
 
 ## Screenshot
 
