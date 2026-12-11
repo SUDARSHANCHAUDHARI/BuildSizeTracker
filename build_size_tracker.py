@@ -12,6 +12,7 @@ Usage:
   python3 build_size_tracker.py trend --app MyApp
   python3 build_size_tracker.py --about
 """
+import os
 import sys
 import json
 import argparse
@@ -25,15 +26,22 @@ ABOUT = ("\n  BuildSizeTracker v1.0\n  Author:  Sudarshan Chaudhari\n  Company: 
 
 
 def load():
-    try:
-        return json.loads(HIST.read_text())
-    except (OSError, json.JSONDecodeError):
+    if not HIST.exists():
         return []
+    try:
+        data = json.loads(HIST.read_text())
+    except (OSError, json.JSONDecodeError) as e:
+        sys.exit(f"cannot read {HIST}: {e} (fix or move it; not overwriting)")
+    if not isinstance(data, list):
+        sys.exit(f"{HIST} is not a list of records (fix or move it; not overwriting)")
+    return [e for e in data if isinstance(e, dict) and {"app", "version", "size", "file", "at"} <= e.keys()]
 
 
 def save(x):
     STORE.mkdir(parents=True, exist_ok=True)
-    HIST.write_text(json.dumps(x, indent=2))
+    tmp = HIST.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(x, indent=2))
+    os.replace(tmp, HIST)
 
 
 def human(n): return f"{n/1024/1024:.2f} MB"
