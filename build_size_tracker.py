@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_size_tracker.py — BuildSizeTracker (SudarshanTechLabs)   [UNVERIFIED — test on your Mac]
+build_size_tracker.py — BuildSizeTracker (SudarshanTechLabs)
 
 Records APK/AAB size per app over time and shows the trend, so size regressions are visible
 across releases. Stdlib only.
@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 STORE = Path.home() / "Documents" / "BuildSizes"
 HIST = STORE / "history.json"
 ABOUT = ("\n  BuildSizeTracker v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 def load():
